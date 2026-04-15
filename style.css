@@ -1,0 +1,28 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ff416c, #ff4b2b);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.app {
+  margin-top: 100px;
+}
+
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #0072ff;
+  color: white;
+  cursor: pointer;
+}
